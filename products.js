@@ -47,6 +47,26 @@ window.STORE = {
         { id: "pro", label: "Pro", price: 59, desc: "Starter + نشر على VPS + إعداد القنوات + 30 يوم إصلاحات" },
         { id: "white", label: "White-label", price: 99, desc: "Pro + ميزة مخصصة + تعليمات إعادة البيع" }
       ]
+    },
+    {
+      id: "cryptopay-gateway",
+      name: "CryptoPay Gateway",
+      nameAr: "بوابة دفع USDT (TRC-20) تستضيفها بنفسك",
+      summary: "بوابة دفع مستقلة لأي موقع أو متجر: أنشئ فاتورة عبر API، أرسل للعميل صفحة دفع عربية، تحقق تلقائي من التحويل على TRON، واستلم Webhook موقّعاً.",
+      features: [
+        "Python خالص — stdlib فقط + SQLite",
+        "REST API: إنشاء / تحقق / إلغاء / تأكيد يدوي / إحصائيات",
+        "صفحة دفع عربية RTL مع QR وعدّاد وتحديث تلقائي",
+        "مطابقة تحويلات TRC-20 بمبلغ ميكروي فريد لكل فاتورة",
+        "Webhooks موقّعة HMAC-SHA256 مع 5 إعادة محاولات",
+        "دليل نشر VPS + Nginx/HTTPS + اختبارات HTTP كاملة"
+      ],
+      badge: "غير تيليجرام",
+      tiers: [
+        { id: "starter", label: "Starter", price: 39, desc: "الكود الكامل + دليل التشغيل" },
+        { id: "pro", label: "Pro", price: 79, desc: "Starter + نشر على VPS + ربط الدومين/TLS + 30 يوم إصلاحات" },
+        { id: "white", label: "White-label", price: 139, desc: "Pro + ربط مخصص (Webhook/تصميم صفحة الدفع) + تعليمات إعادة البيع" }
+      ]
     }
   ]
 };
