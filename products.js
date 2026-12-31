@@ -5,8 +5,8 @@ window.STORE = {
   wallet: "TFDFQGEGA9X4ta16zTnikWSfK6pKQZXFkm",
   network: "TRON (TRC-20)",
   contract: "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
-  supportTelegram: "@YourSupportUsername",
-  supportUrl: "https://t.me/YourSupportUsername",
+  supportTelegram: "@gt1_v",
+  supportUrl: "https://t.me/gt1_v",
   products: [
     {
       id: "tg-usdt-store",
