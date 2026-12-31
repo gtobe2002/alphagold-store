@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALPHA GOLD — أدوات رقمية جاهزة</title>
+  <meta name="description" content="كيتات برمجية جاهزة: بوت متجر USDT لتيليجرام وبوت نشر تلقائي للقنوات. تسليم فوري بعد الدفع." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="logo" href="#top">ALPHA<span>GOLD</span></a>
+      <nav class="links">
+        <a href="#products">المنتجات</a>
+        <a href="#how">طريقة الشراء</a>
+        <a href="#faq">الأسئلة</a>
+        <a href="#contact" class="btn btn-small">تواصل</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <span class="pill">Digital Kits · دفع USDT · تسليم فوري</span>
+        <h1>أدوات جاهزة تشتغل بدلاً منك<br /><em>وكود نظيف بدون مفاجآت.</em></h1>
+        <p class="sub">كيتات مصدرية مكتوبة باحتراف — Python خالص، بدون مكتبات ثقيلة، مع دليل تشغيل واختبارات. تشتري مرة وتستخدم للأبد.</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-gold">تصفح المنتجات</a>
+          <a href="#how" class="btn btn-ghost">كيف أشتري؟</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2</strong><span>كيتات جاهزة</span></div>
+          <div><strong>0</strong><span>مكتبات خارجية</span></div>
+          <div><strong>USDT</strong><span>TRC-20 مباشر</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section">
+      <div class="wrap">
+        <h2>المنتجات</h2>
+        <p class="section-sub">كل كيت يأتي مع كود المصدر الكامل، اختبارات، README، ودليل نشر. اختر الباقة ونرسلها لك بعد تأكيد الدفع.</p>
+        <div id="product-grid" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="how" class="section alt">
+      <div class="wrap">
+        <h2>طريقة الشراء</h2>
+        <div class="steps">
+          <div class="step"><span>1</span><h3>اختر المنتج والباقة</h3><p>اضغط «اشترِ الآن» على الباقة المناسبة.</p></div>
+          <div class="step"><span>2</span><h3>حوّل USDT</h3><p>أرسل المبلغ بالضبط على شبكة TRON (TRC-20) إلى العنوان الظاهر.</p></div>
+          <div class="step"><span>3</span><h3>أرسل TXID</h3><p>بعد التحويل، أرسل هاش المعاملة على تيليجرام مع اسم الباقة.</p></div>
+          <div class="step"><span>4</span><h3>استلم الكيت</h3><p>نتحقق من التحويل ونرسل ملف ZIP + دليل التشغيل فوراً.</p></div>
+        </div>
+        <div class="note">تنبيه: أرسل USDT على شبكة <strong>TRON (TRC-20)</strong> فقط. أي شبكة أخرى لا تُقبل.</div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="wrap narrow">
+        <h2>الأسئلة الشائعة</h2>
+        <details><summary>هل أحتاج خبرة برمجية للتشغيل؟</summary><p>دليل التشغيل خطوة بخطوة يكفي — تحتاج Python 3.10+ وتوكن بوت من BotFather. باقة Pro تتضمن النشر عنك.</p></details>
+        <details><summary>ما هي طريقة الدفع؟</summary><p>USDT على شبكة TRON (TRC-20) مباشرة إلى المحفظة المعروضة. للطلبات عبر المنصات، تواصل معنا.</p></details>
+        <details><summary>هل المنتج يُعاد بيعه لعملائي؟</summary><p>باقة White-label تسمح بإعادة البيع باسم علامتك التجارية. باقة Starter للاستخدام الشخصي/التجاري الواحد.</p></details>
+        <details><summary>هل أحصل على تحديثات؟</summary><p>تحديثات إصدار 1.x مجانية، وباقة Pro تشمل إصلاحات لمدة 30 يوماً.</p></details>
+        <details><summary>سياسة الاسترجاع؟</summary><p>المنتج رقمي والتسليم فوري. إذا لم يعمل الكود على نسخة Python مدعومة، أرسل سجل الخطأ خلال 14 يوماً وسنصلحه أو نعيد المبلغ.</p></details>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="wrap narrow center">
+        <h2>جاهز للشراء؟</h2>
+        <p class="section-sub">راسلنا على تيليجرام مع اسم الكيت والباقة، أو حوّل USDT مباشرة وأرسل TXID.</p>
+        <a id="contact-link" class="btn btn-gold" href="#" target="_blank" rel="noopener">تواصل عبر تيليجرام</a>
+        <p class="wallet-line">محفظة USDT (TRC-20): <code id="wallet-address"></code> <button class="copy" data-copy="wallet">نسخ</button></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span class="logo">ALPHA<span>GOLD</span></span>
+      <span>© <span id="year"></span> ALPHA GOLD — جميع الحقوق محفوظة.</span>
+    </div>
+  </footer>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="إغلاق">✕</button>
+      <h3 id="modal-title">إتمام الطلب</h3>
+      <p id="modal-desc" class="section-sub"></p>
+      <div class="pay-box">
+        <div class="pay-row"><span>الشبكة</span><strong id="pay-network"></strong></div>
+        <div class="pay-row"><span>المبلغ المطلوب</span><strong id="pay-amount" class="gold"></strong></div>
+        <div class="pay-row"><span>العنوان</span><code id="pay-wallet"></code></div>
+        <button class="btn btn-gold full" data-copy="wallet">نسخ العنوان</button>
+        <img id="pay-qr" class="qr" alt="QR" width="170" height="170" loading="lazy" />
+      </div>
+      <ol class="pay-steps">
+        <li>حوّل المبلغ <strong>بالضبط</strong> على شبكة TRON (TRC-20).</li>
+        <li>انسخ هاش المعاملة (TXID) من المحفظة.</li>
+        <li>أرسله لنا على <a id="pay-support" href="#" target="_blank" rel="noopener">تيليجرام</a> مع اسم الباقة.</li>
+      </ol>
+      <p class="fine">التسليم عادة خلال دقائق ضمن ساعات العمل. احتفظ بـ TXID لإثبات الدفع.</p>
+    </div>
+  </div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
