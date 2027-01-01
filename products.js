@@ -245,6 +245,25 @@ window.STORE = {
         { id: "starter", label: "Starter", price: 29, desc: "الكود الكامل + دليل التشغيل" },
         { id: "pro", label: "Pro", price: 70, desc: "Starter + نشر على VPS + إعداد العملة والبراند + 30 يوم إصلاحات" }
       ]
+    },
+    {
+      id: "taskforge",
+      name: "TaskForge — Job Queue & Workers",
+      nameAr: "طابور مهام متقدم مع عمال ولوحة حيّة",
+      summary: "شغّل مهام الخلفية بلا SaaS: أولوية، تأخير، سحب ذرّي لعدة عمال، إعادة محاولة بتراجع أُسّي وdead-letter، مهام أمر شل أو HTTP، ولوحة ويب حيّة.",
+      features: [
+        "Python خالص + SQLite — بدون مكتبات خارجية",
+        "أولوية 1-10 + FIFO داخل كل أولوية",
+        "تأخير/جدولة run_at + إلغاء وإعادة",
+        "إعادة محاولة تلقائية بتراجع أُسّي ثم dead",
+        "منفّذ command (شل) و HTTP مع مهلة",
+        "عامل منفصل (worker mode) + لوحة ويب + 7 اختبارات"
+      ],
+      badge: "متقدم",
+      tiers: [
+        { id: "starter", label: "Starter", price: 39, desc: "الكود الكامل + دليل التشغيل" },
+        { id: "pro", label: "Pro", price: 70, desc: "Starter + نشر على VPS + إعداد العمال + 30 يوم إصلاحات" }
+      ]
     }
   ]
 };
