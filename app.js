@@ -98,6 +98,8 @@
   if (paySupport) paySupport.href = S.supportUrl || "#";
   var payBot = document.getElementById("pay-bot");
   if (payBot) { payBot.href = S.botUrl || "#"; payBot.textContent = S.botTelegram || "@AlphaGoldKitsBot"; }
+  var sellLink = document.getElementById("sellhub-link");
+  if (sellLink && S.sellhubUrl) sellLink.href = S.sellhubUrl;
   var botLink = document.getElementById("bot-link");
   if (botLink) { botLink.href = S.botUrl || "#"; botLink.textContent = "????? ????? ??? " + (S.botTelegram || "@AlphaGoldKitsBot"); }
   document.getElementById("year").textContent = new Date().getFullYear();

@@ -9,6 +9,7 @@ window.STORE = {
   supportUrl: "https://t.me/gt1_v",
   botTelegram: "@AlphaGoldKitsBot",
   botUrl: "https://t.me/AlphaGoldKitsBot",
+  sellhubUrl: "https://sellhub.fr/s/alphagold",
   products: [
     {
       id: "tg-usdt-store",
