@@ -8,9 +8,9 @@
 
 > 🛠 أدوات جاهزة توفّر وقتك — كود نظيف، تسليم فوري، بدون اشتراكات:
 >
-> 1️⃣ بوت متجر تيليجرام مع دفع USDT (TRC-20) وتحقق تلقائي — من $29
-> 2️⃣ بوت نشر تلقائي لقنوات تيليجرام + RSS — من $29
-> 3️⃣ CryptoPay Gateway: بوابة دفع USDT تستضيفها عندك + Webhooks — من $39
+> 1️⃣ بوت متجر تيليجرام مع دفع USDT (TRC-20) وتحقق تلقائي — من $20
+> 2️⃣ بوت نشر تلقائي لقنوات تيليجرام + RSS — من $20
+> 3️⃣ CryptoPay Gateway: بوابة دفع USDT تستضيفها عندك + Webhooks — من $27
 >
 > 🔗 https://gtobe2002.github.io/alphagold-store/
 > 💬 @gt1_v
@@ -19,9 +19,9 @@
 
 > 🛠 Ready-made tools that pay for themselves — clean code, instant delivery, no subscriptions:
 >
-> 1️⃣ Telegram USDT Store Bot — TRC-20 auto-delivery — from $29
-> 2️⃣ Telegram Channel Auto-Poster — scheduling + RSS — from $29
-> 3️⃣ CryptoPay Gateway — self-hosted USDT checkout API + signed webhooks — from $39
+> 1️⃣ Telegram USDT Store Bot — TRC-20 auto-delivery — from $20
+> 2️⃣ Telegram Channel Auto-Poster — scheduling + RSS — from $20
+> 3️⃣ CryptoPay Gateway — self-hosted USDT checkout API + signed webhooks — from $27
 >
 > 🔗 https://gtobe2002.github.io/alphagold-store/
 > 💬 @gt1_v
@@ -31,7 +31,7 @@
 > Selling digital products? Stop losing buyers to slow checkout.
 > CryptoPay Gateway: self-hosted USDT (TRC-20) invoices, auto-verification, signed webhooks. Pure Python.
 > + 2 Telegram bots for stores & channels.
-> From $29 → https://gtobe2002.github.io/alphagold-store/
+> From $20 → https://gtobe2002.github.io/alphagold-store/
 > DM @gt1_v
 
 ## Reddit (r/SideProject / r/selfhosted style)
