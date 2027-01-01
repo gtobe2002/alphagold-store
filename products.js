@@ -150,6 +150,101 @@ window.STORE = {
         { id: "pro", label: "Pro", price: 19, desc: "Starter + نشر VPS + دومين/TLS + 30 يوم إصلاحات" },
         { id: "white", label: "White-label", price: 39, desc: "Pro + ميزة مخصصة (تحويل تلقائي/واجهة) + تعليمات إعادة البيع" }
       ]
+    },
+    {
+      id: "vaultlink",
+      name: "VaultLink — One-Time Secret Sharing",
+      nameAr: "مشاركة أسرار لمرة واحدة مع حرق تلقائي",
+      summary: "شارك كلمات المرور والمفاتيح عبر روابط تُحرق بعد الاستلام: تشفير عند التخزين، صلاحية ومشاهدات محدودة، وصفحة عرض عربية.",
+      features: [
+        "Python خالص + SQLite — بدون مكتبات",
+        "تشفير عند التخزين (HMAC-SHA256 keystream + MAC)",
+        "صلاحية 30 ثانية – 30 يوم + حد مشاهدات 1-100",
+        "حرق تلقائي بعد آخر مشاهدة",
+        "صفحة عربية RTL مع زر نسخ",
+        "اختبارات + دليل نشر VPS/Nginx"
+      ],
+      badge: "جديد",
+      tiers: [
+        { id: "starter", label: "Starter", price: 19, desc: "الكود الكامل + دليل التشغيل" },
+        { id: "pro", label: "Pro", price: 70, desc: "Starter + نشر على VPS + دومين/TLS + 30 يوم إصلاحات" }
+      ]
+    },
+    {
+      id: "backupdock",
+      name: "BackupDock — Scheduled Backups",
+      nameAr: "نسخ احتياطي مجدول مع تحقق SHA-256 واسترجاع آمن",
+      summary: "نسخ tar.gz تلقائية لمجلداتك: بصمة SHA-256 لكل نسخة، سياسة احتفاظ، تحقق من السلامة، واسترجاع آمن عبر CLI.",
+      features: [
+        "Python خالص + SQLite — بدون مكتبات",
+        "جدولة دورية + تشغيل يدوي عبر API",
+        "SHA-256 لكل نسخة + verify يكشف التلاعب",
+        "احتفاظ بعدد نسخ قابل للضبط",
+        "استرجاع يرفض المسارات الخبيثة والمجلد غير الفارغ",
+        "اختبارات + دليل نشر VPS/systemd"
+      ],
+      badge: "جديد",
+      tiers: [
+        { id: "starter", label: "Starter", price: 29, desc: "الكود الكامل + دليل التشغيل" },
+        { id: "pro", label: "Pro", price: 70, desc: "Starter + نشر على VPS + ضبط الجدولة + 30 يوم إصلاحات" }
+      ]
+    },
+    {
+      id: "flagswitch",
+      name: "FlagSwitch — Feature Flags & Rollout",
+      nameAr: "أعلام ميزات ذاتية الاستضافة مع توزيع نسبي ثابت",
+      summary: "أطلق ميزاتك خلف أعلام دون اشتراكات: فعّل أو عطّل عن بُعد، وزّعها على 0-100% من المستخدمين بتوزيع SHA-256 ثابت.",
+      features: [
+        "Python خالص + SQLite — بدون مكتبات",
+        "توزيع نسبي 0-100% ثابت لكل مستخدم",
+        "نداء JSON واحد لكل الأعلام لمستخدم",
+        "API إدارة: إضافة/تعديل/حذف/إحصائيات",
+        "بديل خفيف لـ LaunchDarkly/Unleash",
+        "اختبارات + دليل نشر VPS/systemd"
+      ],
+      badge: "جديد",
+      tiers: [
+        { id: "starter", label: "Starter", price: 24, desc: "الكود الكامل + دليل التشغيل" },
+        { id: "pro", label: "Pro", price: 70, desc: "Starter + نشر على VPS + دومين/TLS + 30 يوم إصلاحات" }
+      ]
+    },
+    {
+      id: "waitlistkit",
+      name: "WaitlistKit — Waitlist & Referral API",
+      nameAr: "قائمة انتظار مع نظام إحالات وترتيب تلقائي",
+      summary: "قائمة انتظار تنمو بنفسها: رمز إحالة فريد لكل مشترك، ترتيب يتقدم بالإحالات، لوحة صدارة، وتصدير CSV.",
+      features: [
+        "Python خالص + SQLite — بدون مكتبات",
+        "تسجيل idempotent بلا تكرار",
+        "ترتيب: الإحالات أولاً ثم الأقدمية",
+        "صفحة حالة عامة بدون كشف البريد",
+        "تصدير CSV كامل للإدارة",
+        "اختبارات + دليل نشر VPS/systemd"
+      ],
+      badge: "جديد",
+      tiers: [
+        { id: "starter", label: "Starter", price: 19, desc: "الكود الكامل + دليل التشغيل" },
+        { id: "pro", label: "Pro", price: 70, desc: "Starter + نشر على VPS + دومين/TLS + 30 يوم إصلاحات" }
+      ]
+    },
+    {
+      id: "invoiceforge",
+      name: "InvoiceForge — Invoice API & Printable HTML",
+      nameAr: "خدمة فواتير مع حساب ضريبة دقيق وصفحة طباعة HTML",
+      summary: "أنشئ فواتير عبر API بحساب سنت-دقيق (Decimal)، ترقيم تلقائي، تتبّع حالات، وصفحة فاتورة HTML جاهزة للطباعة أو PDF.",
+      features: [
+        "Python خالص + SQLite — بدون مكتبات",
+        "حسابات Decimal + ROUND_HALF_UP للضريبة",
+        "ترقيم تلقائي INV-YYYY-0001 أو مخصص",
+        "حالات draft / sent / paid / void",
+        "صفحة HTML نظيفة جاهزة للطباعة/PDF",
+        "اختبارات + دليل نشر VPS/systemd"
+      ],
+      badge: "جديد",
+      tiers: [
+        { id: "starter", label: "Starter", price: 29, desc: "الكود الكامل + دليل التشغيل" },
+        { id: "pro", label: "Pro", price: 70, desc: "Starter + نشر على VPS + إعداد العملة والبراند + 30 يوم إصلاحات" }
+      ]
     }
   ]
 };
