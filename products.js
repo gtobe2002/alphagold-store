@@ -7,6 +7,8 @@ window.STORE = {
   contract: "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
   supportTelegram: "@gt1_v",
   supportUrl: "https://t.me/gt1_v",
+  botTelegram: "@AlphaGoldKitsBot",
+  botUrl: "https://t.me/AlphaGoldKitsBot",
   products: [
     {
       id: "tg-usdt-store",

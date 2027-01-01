@@ -96,6 +96,10 @@
     contactLink.textContent = "تواصل عبر تيليجرام " + (S.supportTelegram || "");
   }
   if (paySupport) paySupport.href = S.supportUrl || "#";
+  var payBot = document.getElementById("pay-bot");
+  if (payBot) { payBot.href = S.botUrl || "#"; payBot.textContent = S.botTelegram || "@AlphaGoldKitsBot"; }
+  var botLink = document.getElementById("bot-link");
+  if (botLink) { botLink.href = S.botUrl || "#"; botLink.textContent = "????? ????? ??? " + (S.botTelegram || "@AlphaGoldKitsBot"); }
   document.getElementById("year").textContent = new Date().getFullYear();
 
   document.addEventListener("click", function (event) {
