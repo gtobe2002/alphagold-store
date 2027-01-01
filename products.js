@@ -10,7 +10,6 @@ window.STORE = {
   products: [
     {
       id: "tg-usdt-store",
-      itchUrl: "https://drmujtaba.itch.io/telegram-usdt-store-bot",
       name: "Telegram USDT Store Bot",
       nameAr: "بوت متجر تيليجرام مع دفع USDT",
       summary: "متجر كامل داخل تيليجرام: كتالوج، دفع USDT على TRON، تحقق تلقائي من التحويل، وتسليم فوري للمنتج مع مفتاح ترخيص.",
@@ -31,7 +30,6 @@ window.STORE = {
     },
     {
       id: "tg-autoposter",
-      itchUrl: "https://drmujtaba.itch.io/telegram-channel-autoposter",
       name: "Telegram Channel Auto-Poster",
       nameAr: "بوت النشر التلقائي في قنوات تيليجرام",
       summary: "قنواتك تنشر 24/7: جدولة، تكرار يومي/أسبوعي/كل فترة، سحب تلقائي من RSS، أزرار CTA، ومنع تكرار.",
@@ -52,7 +50,6 @@ window.STORE = {
     },
     {
       id: "cryptopay-gateway",
-      itchUrl: "https://drmujtaba.itch.io/cryptopay-gateway",
       name: "CryptoPay Gateway",
       nameAr: "بوابة دفع USDT (TRC-20) تستضيفها بنفسك",
       summary: "بوابة دفع مستقلة لأي موقع أو متجر: أنشئ فاتورة عبر API، أرسل للعميل صفحة دفع عربية، تحقق تلقائي من التحويل على TRON، واستلم Webhook موقّعاً.",

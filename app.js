@@ -86,15 +86,6 @@
         tiers.appendChild(row);
       });
       card.appendChild(tiers);
-      if (product.itchUrl) {
-        var itchLink = document.createElement("a");
-        itchLink.className = "btn btn-ghost full";
-        itchLink.href = product.itchUrl;
-        itchLink.target = "_blank";
-        itchLink.rel = "noopener";
-        itchLink.textContent = "Buy on itch.io (card / PayPal)";
-        card.appendChild(itchLink);
-      }
       grid.appendChild(card);
     });
   }
