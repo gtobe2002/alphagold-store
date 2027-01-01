@@ -101,7 +101,7 @@
   var sellLink = document.getElementById("sellhub-link");
   if (sellLink && S.sellhubUrl) sellLink.href = S.sellhubUrl;
   var botLink = document.getElementById("bot-link");
-  if (botLink) { botLink.href = S.botUrl || "#"; botLink.textContent = "????? ????? ??? " + (S.botTelegram || "@AlphaGoldKitsBot"); }
+  if (botLink) { botLink.href = S.botUrl || "#"; botLink.textContent = "اشترِ آلياً عبر " + (S.botTelegram || "@AlphaGoldKitsBot"); }
   document.getElementById("year").textContent = new Date().getFullYear();
 
   document.addEventListener("click", function (event) {
