@@ -12,7 +12,7 @@
 ## 1) Telegram USDT Store Bot
 
 - **File to upload:** `kits/telegram-usdt-store/dist/TelegramUSDTStore-v1.0.0.zip`
-- **Price:** Starter $20 · Pro $41 · White-label $69
+- **Price:** Starter $14 · Pro $29 · White-label $48
 - **Tags:** telegram bot, usdt, crypto, trc20, store, digital products, python, automation, license keys
 - **Title EN:** Telegram USDT Store Bot — Sell Digital Products with TRC-20 Auto-Delivery
 - **Title AR:** بوت متجر تيليجرام — بيع المنتجات الرقمية مع تسليم تلقائي بعد دفع USDT
@@ -23,7 +23,7 @@
 ## 2) Telegram Channel Auto-Poster
 
 - **File to upload:** `kits/telegram-autoposter/dist/TelegramAutoPoster-v1.0.0.zip`
-- **Price:** Starter $20 · Pro $41 · White-label $69
+- **Price:** Starter $14 · Pro $29 · White-label $48
 - **Tags:** telegram channel, autoposter, scheduler, rss, atom, automation, python, sqlite
 - **Title EN:** Telegram Channel Auto-Poster — Scheduling, Repeat Rules & RSS Auto-Publishing
 - **Title AR:** بوت النشر التلقائي لقنوات تيليجرام — جدولة، تكرار، وسحب RSS
@@ -34,7 +34,7 @@
 ## 3) CryptoPay Gateway (غير تيليجرام)
 
 - **File to upload:** `kits/cryptopay-gateway/dist/CryptoPayGateway-v1.0.0.zip`
-- **Price:** Starter $27 · Pro $55 · White-label $97
+- **Price:** Starter $19 · Pro $39 · White-label $68
 - **Tags:** crypto payment gateway, usdt, trc20, tron, api, webhooks, self-hosted, python, checkout, saas
 - **Title EN:** CryptoPay Gateway — Self-Hosted USDT (TRC-20) Checkout API & Signed Webhooks
 - **Title AR:** CryptoPay Gateway — بوابة دفع USDT (TRC-20) مستقلة مع API وWebhooks موقّعة
