@@ -27,7 +27,7 @@ window.STORE = {
       badge: "الأكثر طلباً",
       tiers: [
         { id: "starter", label: "Starter", price: 14, desc: "الكود الكامل + دليل التشغيل" },
-        { id: "pro", label: "Pro", price: 29, desc: "Starter + نشر على VPS + تخصيص + 30 يوم إصلاحات" },
+        { id: "pro", label: "Pro", price: 20, desc: "Starter + نشر على VPS + تخصيص + 30 يوم إصلاحات" },
         { id: "white", label: "White-label", price: 48, desc: "Pro + ميزة مخصصة + تعليمات إعادة البيع" }
       ]
     },
@@ -47,7 +47,7 @@ window.STORE = {
       badge: "جديد",
       tiers: [
         { id: "starter", label: "Starter", price: 14, desc: "الكود الكامل + دليل التشغيل" },
-        { id: "pro", label: "Pro", price: 29, desc: "Starter + نشر على VPS + إعداد القنوات + 30 يوم إصلاحات" },
+        { id: "pro", label: "Pro", price: 20, desc: "Starter + نشر على VPS + إعداد القنوات + 30 يوم إصلاحات" },
         { id: "white", label: "White-label", price: 48, desc: "Pro + ميزة مخصصة + تعليمات إعادة البيع" }
       ]
     },
@@ -67,7 +67,7 @@ window.STORE = {
       badge: "غير تيليجرام",
       tiers: [
         { id: "starter", label: "Starter", price: 19, desc: "الكود الكامل + دليل التشغيل" },
-        { id: "pro", label: "Pro", price: 39, desc: "Starter + نشر على VPS + ربط الدومين/TLS + 30 يوم إصلاحات" },
+        { id: "pro", label: "Pro", price: 27, desc: "Starter + نشر على VPS + ربط الدومين/TLS + 30 يوم إصلاحات" },
         { id: "white", label: "White-label", price: 68, desc: "Pro + ربط مخصص (Webhook/تصميم صفحة الدفع) + تعليمات إعادة البيع" }
       ]
     },
@@ -87,7 +87,7 @@ window.STORE = {
       badge: "جديد",
       tiers: [
         { id: "starter", label: "Starter", price: 14, desc: "الكود الكامل + دليل التشغيل" },
-        { id: "pro", label: "Pro", price: 29, desc: "Starter + نشر على VPS + إعداد المنتجات + 30 يوم إصلاحات" },
+        { id: "pro", label: "Pro", price: 20, desc: "Starter + نشر على VPS + إعداد المنتجات + 30 يوم إصلاحات" },
         { id: "white", label: "White-label", price: 48, desc: "Pro + دمج مخصص لتطبيقك + تعليمات إعادة البيع" }
       ]
     },
@@ -107,7 +107,7 @@ window.STORE = {
       badge: "جديد",
       tiers: [
         { id: "starter", label: "Starter", price: 9, desc: "الكود الكامل + دليل التشغيل" },
-        { id: "pro", label: "Pro", price: 19, desc: "Starter + نشر على VPS + دومين/TLS + 30 يوم إصلاحات" },
+        { id: "pro", label: "Pro", price: 13, desc: "Starter + نشر على VPS + دومين/TLS + 30 يوم إصلاحات" },
         { id: "white", label: "White-label", price: 39, desc: "Pro + ميزة مخصصة (QR/UTM) + تعليمات إعادة البيع" }
       ]
     },
@@ -127,7 +127,7 @@ window.STORE = {
       badge: "جديد",
       tiers: [
         { id: "starter", label: "Starter", price: 12, desc: "الكود الكامل + دليل التشغيل" },
-        { id: "pro", label: "Pro", price: 24, desc: "Starter + نشر VPS + دومين/TLS + 30 يوم إصلاحات" },
+        { id: "pro", label: "Pro", price: 17, desc: "Starter + نشر VPS + دومين/TLS + 30 يوم إصلاحات" },
         { id: "white", label: "White-label", price: 43, desc: "Pro + ميزة مخصصة (SSL/تيليجرام) + تعليمات إعادة البيع" }
       ]
     },
@@ -147,7 +147,7 @@ window.STORE = {
       badge: "جديد",
       tiers: [
         { id: "starter", label: "Starter", price: 9, desc: "الكود الكامل + دليل التشغيل" },
-        { id: "pro", label: "Pro", price: 19, desc: "Starter + نشر VPS + دومين/TLS + 30 يوم إصلاحات" },
+        { id: "pro", label: "Pro", price: 13, desc: "Starter + نشر VPS + دومين/TLS + 30 يوم إصلاحات" },
         { id: "white", label: "White-label", price: 39, desc: "Pro + ميزة مخصصة (تحويل تلقائي/واجهة) + تعليمات إعادة البيع" }
       ]
     },
@@ -167,7 +167,7 @@ window.STORE = {
       badge: "جديد",
       tiers: [
         { id: "starter", label: "Starter", price: 19, desc: "الكود الكامل + دليل التشغيل" },
-        { id: "pro", label: "Pro", price: 70, desc: "Starter + نشر على VPS + دومين/TLS + 30 يوم إصلاحات" }
+        { id: "pro", label: "Pro", price: 49, desc: "Starter + نشر على VPS + دومين/TLS + 30 يوم إصلاحات" }
       ]
     },
     {
@@ -186,7 +186,7 @@ window.STORE = {
       badge: "جديد",
       tiers: [
         { id: "starter", label: "Starter", price: 29, desc: "الكود الكامل + دليل التشغيل" },
-        { id: "pro", label: "Pro", price: 70, desc: "Starter + نشر على VPS + ضبط الجدولة + 30 يوم إصلاحات" }
+        { id: "pro", label: "Pro", price: 49, desc: "Starter + نشر على VPS + ضبط الجدولة + 30 يوم إصلاحات" }
       ]
     },
     {
@@ -205,7 +205,7 @@ window.STORE = {
       badge: "جديد",
       tiers: [
         { id: "starter", label: "Starter", price: 24, desc: "الكود الكامل + دليل التشغيل" },
-        { id: "pro", label: "Pro", price: 70, desc: "Starter + نشر على VPS + دومين/TLS + 30 يوم إصلاحات" }
+        { id: "pro", label: "Pro", price: 49, desc: "Starter + نشر على VPS + دومين/TLS + 30 يوم إصلاحات" }
       ]
     },
     {
@@ -224,7 +224,7 @@ window.STORE = {
       badge: "جديد",
       tiers: [
         { id: "starter", label: "Starter", price: 19, desc: "الكود الكامل + دليل التشغيل" },
-        { id: "pro", label: "Pro", price: 70, desc: "Starter + نشر على VPS + دومين/TLS + 30 يوم إصلاحات" }
+        { id: "pro", label: "Pro", price: 49, desc: "Starter + نشر على VPS + دومين/TLS + 30 يوم إصلاحات" }
       ]
     },
     {
@@ -243,7 +243,7 @@ window.STORE = {
       badge: "جديد",
       tiers: [
         { id: "starter", label: "Starter", price: 29, desc: "الكود الكامل + دليل التشغيل" },
-        { id: "pro", label: "Pro", price: 70, desc: "Starter + نشر على VPS + إعداد العملة والبراند + 30 يوم إصلاحات" }
+        { id: "pro", label: "Pro", price: 49, desc: "Starter + نشر على VPS + إعداد العملة والبراند + 30 يوم إصلاحات" }
       ]
     },
     {
@@ -262,7 +262,7 @@ window.STORE = {
       badge: "متقدم",
       tiers: [
         { id: "starter", label: "Starter", price: 39, desc: "الكود الكامل + دليل التشغيل" },
-        { id: "pro", label: "Pro", price: 70, desc: "Starter + نشر على VPS + إعداد العمال + 30 يوم إصلاحات" }
+        { id: "pro", label: "Pro", price: 49, desc: "Starter + نشر على VPS + إعداد العمال + 30 يوم إصلاحات" }
       ]
     }
   ]
